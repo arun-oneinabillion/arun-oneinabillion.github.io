@@ -5,14 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#050816">
   <meta name="author" content="Arun Chandran">
-  <meta name="description" content="Arun Chandran is a Lead Infrastructure Engineer and Infrastructure Team Lead specializing in enterprise IT operations, service delivery, technical leadership, ITSM, and ITOM.">
-
+  <meta name="description" content="Arun Chandran is a Lead Infrastructure Engineer and Infrastructure Team Lead focused on enterprise IT operations, service delivery, technical leadership, ITSM, and ITOM.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Arun Chandran | Lead Infrastructure Engineer">
   <meta property="og:description" content="Enterprise infrastructure, IT operations, service delivery, and people-first technical leadership.">
   <meta property="og:url" content="https://arun-oneinabillion.github.io/">
   <meta property="og:site_name" content="Arun Chandran">
-
   <title>Arun Chandran | Lead Infrastructure Engineer | IT Operations &amp; Infrastructure Leadership</title>
 
   <style>
@@ -20,19 +18,19 @@
       color-scheme: dark;
       --bg: #050816;
       --bg-alt: #0b1120;
-      --panel: rgba(15, 23, 42, .78);
+      --panel: rgba(15, 23, 42, .84);
       --panel-solid: #111b30;
       --text: #f8fafc;
-      --muted: #b7c5d8;
-      --faint: #94a3b8;
-      --line: rgba(148, 163, 184, .21);
+      --muted: #c1ccdc;
+      --faint: #a7b5ca;
+      --line: rgba(148, 163, 184, .24);
       --cyan: #00e5ff;
       --accent: #73eaff;
       --blue: #2563eb;
       --violet: #8b5cf6;
-      --header: rgba(11, 17, 32, .88);
+      --header: rgba(11, 17, 32, .91);
       --soft: rgba(0, 229, 255, .09);
-      --shadow: 0 22px 65px rgba(0, 0, 0, .2);
+      --shadow: 0 22px 65px rgba(0, 0, 0, .24);
       --width: 1180px;
       --radius: 18px;
     }
@@ -41,16 +39,16 @@
       color-scheme: light;
       --bg: #f5f8fc;
       --bg-alt: #eaf0f8;
-      --panel: rgba(255, 255, 255, .9);
-      --panel-solid: #ffffff;
+      --panel: rgba(255, 255, 255, .94);
+      --panel-solid: #fff;
       --text: #101b30;
-      --muted: #40516a;
-      --faint: #52657e;
-      --line: rgba(55, 81, 115, .2);
+      --muted: #35465e;
+      --faint: #455a74;
+      --line: rgba(55, 81, 115, .23);
       --accent: #006f83;
-      --header: rgba(248, 251, 255, .93);
+      --header: rgba(248, 251, 255, .94);
       --soft: rgba(0, 118, 145, .08);
-      --shadow: 0 22px 65px rgba(31, 54, 87, .09);
+      --shadow: 0 22px 65px rgba(31, 54, 87, .1);
     }
 
     *,
@@ -61,11 +59,12 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 110px;
+      scroll-padding-top: 105px;
     }
 
     body {
       margin: 0;
+      overflow-x: hidden;
       background: var(--bg);
       color: var(--text);
       font-family: Inter, ui-sans-serif, system-ui, -apple-system,
@@ -150,7 +149,7 @@
       position: sticky;
       z-index: 100;
       top: 0;
-      padding: 12px 0 0;
+      padding-top: 12px;
       pointer-events: none;
     }
 
@@ -188,7 +187,7 @@
       width: 38px;
       height: 38px;
       place-items: center;
-      border: 1px solid rgba(0, 229, 255, .45);
+      border: 1px solid rgba(0, 229, 255, .48);
       border-radius: 11px;
       background: linear-gradient(145deg, #10243d, #17213c);
       color: #baf7ff;
@@ -199,7 +198,7 @@
     .brand-mark::after {
       position: absolute;
       inset: -4px;
-      border: 1px solid rgba(0, 229, 255, .12);
+      border: 1px solid rgba(0, 229, 255, .13);
       border-radius: 14px;
       content: "";
       animation: brand-pulse 4s ease-in-out infinite;
@@ -291,7 +290,6 @@
       height: 2px;
       overflow: hidden;
       margin: 0 17px;
-      border-radius: 0 0 3px 3px;
       background: transparent;
     }
 
@@ -307,12 +305,35 @@
       position: relative;
       isolation: isolate;
       overflow: hidden;
-      margin-top: -78px;
-      padding-top: 78px;
+      margin-top: -80px;
+      padding-top: 80px;
       background:
-        radial-gradient(ellipse at 78% 25%, rgba(37, 99, 235, .19), transparent 38%),
-        radial-gradient(ellipse at 90% 75%, rgba(139, 92, 246, .13), transparent 35%),
+        linear-gradient(90deg, rgba(5, 8, 22, .97) 0%, rgba(5, 8, 22, .88) 45%, rgba(5, 8, 22, .55) 100%),
+        linear-gradient(0deg, rgba(5, 8, 22, .55), rgba(5, 8, 22, .15)),
+        url("1.jpg") center 48% / cover no-repeat,
         var(--bg);
+    }
+
+    [data-theme="light"] .hero {
+      background:
+        linear-gradient(90deg, rgba(245, 248, 252, .96) 0%, rgba(245, 248, 252, .87) 48%, rgba(245, 248, 252, .51) 100%),
+        linear-gradient(0deg, rgba(245, 248, 252, .35), rgba(245, 248, 252, .1)),
+        url("1.jpg") center 48% / cover no-repeat,
+        var(--bg);
+    }
+
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      right: -190px;
+      bottom: -240px;
+      width: 520px;
+      height: 520px;
+      border: 1px solid rgba(0, 229, 255, .18);
+      border-radius: 50%;
+      box-shadow: 0 0 0 55px rgba(37, 99, 235, .035), 0 0 0 110px rgba(139, 92, 246, .025);
+      content: "";
+      pointer-events: none;
     }
 
     .network-canvas {
@@ -326,11 +347,11 @@
 
     .hero-inner {
       display: grid;
-      min-height: 680px;
+      min-height: 690px;
       grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr);
       align-items: center;
-      gap: 55px;
-      padding-block: 96px 90px;
+      gap: 52px;
+      padding-block: 100px 90px;
     }
 
     .eyebrow,
@@ -393,10 +414,14 @@
       font-size: .98rem;
     }
 
-    .button-row {
+    .button-row,
+    .contact-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
+    }
+
+    .button-row {
       margin-top: 26px;
     }
 
@@ -414,10 +439,7 @@
       font-size: .85rem;
       font-weight: 750;
       text-decoration: none;
-      transition:
-        transform .2s ease,
-        border-color .2s ease,
-        box-shadow .2s ease;
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
     }
 
     .button:hover {
@@ -440,7 +462,7 @@
     .visual-panel {
       position: relative;
       overflow: hidden;
-      padding: 24px;
+      padding: 22px;
       border: 1px solid var(--line);
       border-radius: 24px;
       background: var(--panel);
@@ -460,14 +482,17 @@
       pointer-events: none;
     }
 
-    .visual-heading {
+    .visual-panel > * {
       position: relative;
+    }
+
+    .visual-heading {
       display: flex;
       justify-content: space-between;
       gap: 12px;
       margin-bottom: 15px;
       color: var(--faint);
-      font-size: .7rem;
+      font-size: .69rem;
       font-weight: 750;
       letter-spacing: .13em;
       text-transform: uppercase;
@@ -478,7 +503,6 @@
     }
 
     .network-diagram {
-      position: relative;
       width: 100%;
       height: auto;
       overflow: visible;
@@ -487,7 +511,7 @@
     .diagram-line {
       fill: none;
       stroke: #42bde4;
-      stroke-opacity: .5;
+      stroke-opacity: .55;
       stroke-width: 1.4;
     }
 
@@ -501,16 +525,13 @@
     }
 
     @keyframes flow {
-      to {
-        stroke-dashoffset: -112;
-      }
+      to { stroke-dashoffset: -112; }
     }
 
     .visual-caption {
-      position: relative;
       margin: 8px 0 0;
       color: var(--muted);
-      font-size: .83rem;
+      font-size: .81rem;
     }
 
     section {
@@ -522,7 +543,7 @@
     }
 
     .section-heading {
-      max-width: 760px;
+      max-width: 780px;
       margin-bottom: 38px;
     }
 
@@ -543,7 +564,7 @@
       display: grid;
       grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
       align-items: start;
-      gap: 55px;
+      gap: 52px;
     }
 
     .about-copy p {
@@ -568,12 +589,12 @@
     }
 
     .panel {
-      padding: 26px;
+      padding: 25px;
     }
 
     .panel h3 {
       margin-bottom: 8px;
-      font-size: 1.05rem;
+      font-size: 1.04rem;
     }
 
     .panel-note {
@@ -582,8 +603,7 @@
       font-size: .86rem;
     }
 
-    .focus-buttons,
-    .fit-buttons {
+    .choice-list {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
@@ -596,7 +616,7 @@
       border-radius: 9px;
       background: transparent;
       color: var(--muted);
-      font-size: .82rem;
+      font-size: .81rem;
       font-weight: 700;
       cursor: pointer;
       transition: border-color .2s ease, color .2s ease, background .2s ease;
@@ -609,63 +629,61 @@
       color: var(--text);
     }
 
-    .focus-output,
-    .fit-output {
-      min-height: 115px;
-      margin-top: 20px;
-      padding: 18px;
+    .choice-output {
+      min-height: 110px;
+      margin-top: 19px;
+      padding: 17px;
       border-left: 2px solid var(--accent);
       border-radius: 0 10px 10px 0;
       background: var(--soft);
     }
 
-    .focus-output h4,
-    .fit-output h3 {
+    .choice-output h4,
+    .choice-output h3 {
       margin-bottom: 6px;
-      font-size: 1rem;
+      font-size: .98rem;
     }
 
-    .focus-output p,
-    .fit-output p {
+    .choice-output p {
       margin-bottom: 0;
       color: var(--muted);
-      font-size: .88rem;
+      font-size: .87rem;
+    }
+
+    .expertise-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(260px, .42fr);
+      align-items: start;
+      gap: 18px;
     }
 
     .expertise-grid {
       display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
     }
 
     .card {
       position: relative;
-      padding: 25px;
-      transition: transform .22s ease, border-color .22s ease;
+      padding: 24px;
+      transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
     }
 
     .card:hover,
     .timeline-card:hover,
     .case-card:hover,
-    .credential:hover {
+    .credential:hover,
+    .education-card:hover {
       transform: translateY(-3px);
       border-color: var(--accent);
-    }
-
-    .expertise-card {
-      grid-column: span 2;
-    }
-
-    .expertise-card:nth-child(4),
-    .expertise-card:nth-child(5) {
-      grid-column: span 3;
+      box-shadow: 0 20px 55px rgba(0, 229, 255, .08);
     }
 
     .icon-box {
       display: grid;
-      width: 46px;
-      height: 46px;
-      margin-bottom: 18px;
+      width: 45px;
+      height: 45px;
+      margin-bottom: 17px;
       place-items: center;
       border: 1px solid var(--line);
       border-radius: 12px;
@@ -676,12 +694,13 @@
     .card h3,
     .case-card h3 {
       margin-bottom: 9px;
-      font-size: 1.05rem;
+      font-size: 1.03rem;
       letter-spacing: -.015em;
       line-height: 1.35;
     }
 
     .card p {
+      margin-bottom: 13px;
       color: var(--muted);
       font-size: .88rem;
     }
@@ -701,26 +720,88 @@
       border-radius: 7px;
       background: var(--soft);
       color: var(--text);
-      font-size: .75rem;
+      font-size: .74rem;
       line-height: 1.4;
     }
 
     .skill-label {
-      margin: 17px 0 9px;
+      margin: 16px 0 8px;
       color: var(--faint);
-      font-size: .75rem;
+      font-size: .74rem;
       font-weight: 750;
     }
 
-    .leadership-grid,
-    .case-grid,
-    .credential-grid {
-      display: grid;
-      gap: 16px;
+    .expertise-image {
+      position: sticky;
+      top: 112px;
+      overflow: hidden;
+      min-height: 380px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel-solid);
+      box-shadow: var(--shadow);
+    }
+
+    .expertise-image img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .image-caption {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      padding: 42px 18px 17px;
+      background: linear-gradient(transparent, rgba(5, 8, 22, .94));
+      color: #f8fafc;
+      font-size: .82rem;
+      font-weight: 650;
+    }
+
+    details.expandable {
+      border-top: 1px solid var(--line);
+      margin-top: 16px;
+      padding-top: 12px;
+    }
+
+    details.expandable summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      color: var(--accent);
+      font-size: .81rem;
+      font-weight: 750;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    details.expandable summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.expandable summary::after {
+      content: "+";
+      font-size: 1.1rem;
+    }
+
+    details.expandable[open] summary::after {
+      content: "−";
+    }
+
+    details.expandable p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: .86rem;
     }
 
     .leadership-grid {
+      display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
     }
 
     .leadership-card {
@@ -822,13 +903,15 @@
     }
 
     .case-grid {
+      display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
     }
 
     .case-card {
       display: flex;
       flex-direction: column;
-      padding: 26px;
+      padding: 25px;
       transition: transform .22s ease, border-color .22s ease;
     }
 
@@ -838,12 +921,12 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 17px;
+      margin-bottom: 16px;
     }
 
     .case-number {
       color: var(--accent);
-      font-size: .73rem;
+      font-size: .72rem;
       font-weight: 800;
       letter-spacing: .1em;
     }
@@ -855,7 +938,7 @@
       border-radius: 999px;
       background: var(--soft);
       color: var(--accent);
-      font-size: .68rem;
+      font-size: .67rem;
       font-weight: 800;
       letter-spacing: .05em;
       text-transform: uppercase;
@@ -869,7 +952,7 @@
 
     .case-details dt {
       margin-bottom: 3px;
-      font-size: .73rem;
+      font-size: .72rem;
       font-weight: 800;
       letter-spacing: .04em;
       text-transform: uppercase;
@@ -878,19 +961,59 @@
     .case-details dd {
       margin: 0;
       color: var(--muted);
-      font-size: .87rem;
+      font-size: .86rem;
     }
 
     .case-technologies {
       margin-top: auto;
-      padding-top: 20px;
+      padding-top: 19px;
     }
 
     .case-technologies h4 {
       margin-bottom: 9px;
-      font-size: .73rem;
+      font-size: .72rem;
       letter-spacing: .04em;
       text-transform: uppercase;
+    }
+
+    .ai-showcase {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      align-items: center;
+      gap: 30px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+    }
+
+    .ai-image {
+      min-height: 320px;
+      overflow: hidden;
+      border-radius: 15px;
+      background: var(--bg-alt);
+    }
+
+    .ai-image img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .ai-copy {
+      padding: 10px;
+    }
+
+    .ai-copy h3 {
+      margin-bottom: 12px;
+      font-size: 1.35rem;
+      letter-spacing: -.03em;
+    }
+
+    .ai-copy p {
+      color: var(--muted);
     }
 
     .education-card {
@@ -899,16 +1022,17 @@
       align-items: flex-start;
       gap: 18px;
       padding: 27px;
+      transition: transform .22s ease, border-color .22s ease;
     }
 
     .education-card .icon-box {
-      flex: 0 0 46px;
+      flex: 0 0 45px;
       margin: 0;
     }
 
     .education-card h3 {
       margin-bottom: 5px;
-      font-size: 1.1rem;
+      font-size: 1.08rem;
     }
 
     .education-card p {
@@ -920,21 +1044,53 @@
       margin-bottom: 0;
     }
 
-    .learning-group + .learning-group {
-      margin-top: 36px;
+    .learning-showcase {
+      display: grid;
+      grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+      align-items: stretch;
+      gap: 18px;
+    }
+
+    .learning-image {
+      position: relative;
+      min-height: 400px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel-solid);
+      box-shadow: var(--shadow);
+    }
+
+    .learning-image img {
+      width: 100%;
+      height: 100%;
+      min-height: 400px;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .learning-image .image-caption {
+      padding: 55px 18px 18px;
+    }
+
+    .learning-content {
+      display: grid;
+      gap: 25px;
     }
 
     .learning-group h3 {
-      margin-bottom: 16px;
-      font-size: 1.12rem;
+      margin-bottom: 13px;
+      font-size: 1.08rem;
     }
 
     .credential-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
     }
 
     .credential {
-      padding: 22px;
+      padding: 18px;
       transition: transform .22s ease, border-color .22s ease;
     }
 
@@ -943,7 +1099,7 @@
       align-items: flex-start;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 17px;
+      margin-bottom: 13px;
     }
 
     .credential-top .icon {
@@ -951,22 +1107,22 @@
     }
 
     .credential h4 {
-      margin-bottom: 6px;
-      font-size: .97rem;
+      margin-bottom: 5px;
+      font-size: .91rem;
       line-height: 1.4;
     }
 
     .credential p {
       margin-bottom: 0;
       color: var(--muted);
-      font-size: .85rem;
+      font-size: .82rem;
     }
 
     .fit-panel {
       display: grid;
       grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
       gap: 24px;
-      padding: 28px;
+      padding: 27px;
     }
 
     .fit-panel h3 {
@@ -975,17 +1131,22 @@
 
     .fit-panel > div > p {
       color: var(--muted);
-      font-size: .9rem;
+      font-size: .89rem;
     }
 
     .fit-output {
-      min-height: 145px;
+      min-height: 150px;
       margin-top: 0;
+    }
+
+    .fit-output .detail-list {
+      margin-top: 11px;
+      font-size: .82rem;
     }
 
     .contact-section {
       background:
-        radial-gradient(ellipse at 80% 40%, rgba(37, 99, 235, .16), transparent 42%),
+        radial-gradient(ellipse at 82% 45%, rgba(37, 99, 235, .15), transparent 42%),
         var(--bg-alt);
     }
 
@@ -1070,13 +1231,17 @@
       animation: reveal-in .55s ease both;
     }
 
-    @media (max-width: 1150px) {
+    @media (max-width: 1120px) {
       .brand-name {
         display: none;
       }
 
       .site-nav {
-        gap: 11px;
+        gap: 10px;
+      }
+
+      .site-nav a {
+        font-size: .7rem;
       }
     }
 
@@ -1102,6 +1267,20 @@
 
       .leadership-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .expertise-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .expertise-image {
+        position: relative;
+        top: auto;
+        min-height: 260px;
+      }
+
+      .expertise-image img {
+        height: 310px;
       }
     }
 
@@ -1171,11 +1350,11 @@
       .hero-inner {
         min-height: auto;
         grid-template-columns: 1fr;
-        padding-block: 90px 70px;
+        padding-block: 92px 65px;
       }
 
       .visual-panel {
-        max-width: 550px;
+        max-width: 560px;
       }
 
       section {
@@ -1184,19 +1363,25 @@
 
       .about-grid,
       .fit-panel,
-      .contact-grid {
+      .contact-grid,
+      .ai-showcase,
+      .learning-showcase {
         grid-template-columns: 1fr;
-        gap: 25px;
+        gap: 24px;
       }
 
-      .expertise-card,
-      .expertise-card:nth-child(4),
-      .expertise-card:nth-child(5) {
-        grid-column: span 3;
+      .expertise-image {
+        min-height: 300px;
       }
 
-      .credential-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+      .expertise-image img {
+        height: 330px;
+      }
+
+      .learning-image,
+      .learning-image img {
+        min-height: 300px;
+        height: 300px;
       }
     }
 
@@ -1223,12 +1408,6 @@
       .case-grid,
       .credential-grid {
         grid-template-columns: 1fr;
-      }
-
-      .expertise-card,
-      .expertise-card:nth-child(4),
-      .expertise-card:nth-child(5) {
-        grid-column: auto;
       }
 
       .timeline {
@@ -1374,7 +1553,9 @@
             title="Toggle color theme"
             hidden
           >
-            <svg class="icon" aria-hidden="true"><use id="theme-icon" href="#icon-sun"></use></svg>
+            <svg class="icon" aria-hidden="true">
+              <use id="theme-icon" href="#icon-sun"></use>
+            </svg>
           </button>
 
           <button
@@ -1429,7 +1610,6 @@
               <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg>
             </a>
             <a class="button" href="#projects">View Projects</a>
-            <a class="button" href="#leadership">Leadership</a>
             <a
               class="button"
               href="https://www.linkedin.com/in/arunchandran-iam1inabilliion/"
@@ -1437,15 +1617,6 @@
               rel="noopener noreferrer"
             >
               Connect on LinkedIn
-              <svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg>
-            </a>
-            <a
-              class="button"
-              href="https://github.com/arun-oneinabillion"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              GitHub
               <svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg>
             </a>
             <a class="button" href="#contact">Get in Touch</a>
@@ -1462,7 +1633,7 @@
             class="network-diagram"
             viewBox="0 0 420 300"
             role="img"
-            aria-label="Abstract diagram of interconnected infrastructure, cloud, services, and people"
+            aria-label="Abstract interconnected infrastructure, cloud, services, and people"
           >
             <defs>
               <linearGradient id="diagram-gradient" x1="0" y1="0" x2="1" y2="1">
@@ -1540,23 +1711,20 @@
           <div class="panel reveal">
             <h3>Professional focus</h3>
             <p class="panel-note">Explore the areas that shape my approach.</p>
-
-            <div class="focus-buttons" aria-label="Professional focus areas">
+            <div class="choice-list" aria-label="Professional focus areas">
               <button class="choice-button" type="button" data-focus="infrastructure" aria-pressed="true">Infrastructure</button>
               <button class="choice-button" type="button" data-focus="operations" aria-pressed="false">IT Operations</button>
               <button class="choice-button" type="button" data-focus="delivery" aria-pressed="false">Service Delivery</button>
               <button class="choice-button" type="button" data-focus="leadership" aria-pressed="false">Leadership</button>
               <button class="choice-button" type="button" data-focus="automation" aria-pressed="false">Automation</button>
             </div>
-
-            <div class="focus-output" aria-live="polite" aria-atomic="true">
+            <div class="choice-output" aria-live="polite" aria-atomic="true">
               <h4 id="focus-title">Infrastructure</h4>
               <p id="focus-description">
                 Supporting enterprise infrastructure, modern workplace platforms,
                 identity, and endpoint operations.
               </p>
             </div>
-
             <noscript>
               <p class="panel-note">Focus areas also include IT operations, service delivery, leadership, and automation.</p>
             </noscript>
@@ -1576,104 +1744,145 @@
           </p>
         </div>
 
-        <div class="expertise-grid">
-          <article class="card expertise-card reveal">
-            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-server"></use></svg></span>
-            <h3>Enterprise Infrastructure</h3>
-            <p>Supporting infrastructure and resolving operational issues across workplace environments.</p>
-            <ul class="skill-list">
-              <li>Enterprise Infrastructure Operations</li>
-              <li>Windows Infrastructure</li>
-              <li>Microsoft Azure</li>
-              <li>Microsoft 365</li>
-              <li>Active Directory</li>
-              <li>Microsoft Entra ID</li>
-              <li>Enterprise Troubleshooting</li>
-            </ul>
-          </article>
+        <div class="expertise-layout">
+          <div class="expertise-grid">
+            <article class="card reveal">
+              <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-server"></use></svg></span>
+              <h3>Enterprise Infrastructure</h3>
+              <p>Supporting infrastructure and resolving operational issues across workplace environments.</p>
+              <ul class="skill-list">
+                <li>Windows Infrastructure</li>
+                <li>Enterprise Infrastructure Operations</li>
+                <li>Enterprise Troubleshooting</li>
+              </ul>
+              <details class="expandable">
+                <summary>Related platform experience</summary>
+                <p>Microsoft Azure, Microsoft 365, Active Directory, and Microsoft Entra ID.</p>
+              </details>
+            </article>
 
-          <article class="card expertise-card reveal">
-            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-shield"></use></svg></span>
-            <h3>Endpoint &amp; Identity Operations</h3>
-            <p>Supporting access and end-user technology with attention to continuity and governance.</p>
-            <ul class="skill-list">
-              <li>SCCM / MECM</li>
-              <li>Tanium</li>
-              <li>Endpoint Management</li>
-              <li>Endpoint Administration</li>
-              <li>Software Deployment</li>
-              <li>Identity and Access Management</li>
-              <li>Access Governance</li>
-              <li>Windows Troubleshooting</li>
-              <li>Service Restoration</li>
-            </ul>
-          </article>
+            <article class="card reveal">
+              <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-grid"></use></svg></span>
+              <h3>Microsoft 365 &amp; Azure</h3>
+              <p>Supporting modern workplace and cloud environments as part of enterprise operations.</p>
+              <ul class="skill-list">
+                <li>Microsoft 365</li>
+                <li>Azure</li>
+                <li>SharePoint</li>
+              </ul>
+              <details class="expandable">
+                <summary>Related tools and learning</summary>
+                <p>Power Automate and Microsoft 365 Copilot are included in my professional exploration and development.</p>
+              </details>
+            </article>
 
-          <article class="card expertise-card reveal">
-            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-service"></use></svg></span>
-            <h3>IT Service Management</h3>
-            <p>Applying structured service practices to support effective delivery and operational oversight.</p>
-            <ul class="skill-list">
-              <li>ITSM</li>
-              <li>ITOM</li>
-              <li>Incident Management</li>
-              <li>Problem Management</li>
-              <li>Change Management</li>
-              <li>Request Management</li>
-              <li>Service Delivery</li>
-              <li>SLA / KPI Monitoring</li>
-              <li>Technical Escalation Management</li>
-              <li>Root Cause Analysis</li>
-              <li>Knowledge Management</li>
-            </ul>
-          </article>
+            <article class="card reveal">
+              <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-shield"></use></svg></span>
+              <h3>Identity &amp; Access Management</h3>
+              <p>Supporting identity, access, and governance practices within enterprise environments.</p>
+              <ul class="skill-list">
+                <li>Identity and Access Management</li>
+                <li>Active Directory</li>
+                <li>Microsoft Entra ID</li>
+                <li>Access Governance</li>
+              </ul>
+              <details class="expandable">
+                <summary>Operational focus</summary>
+                <p>Identity and access operations connect user support, service continuity, and security considerations.</p>
+              </details>
+            </article>
 
-          <article class="card expertise-card reveal">
-            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-grid"></use></svg></span>
-            <h3>Platforms &amp; Tools</h3>
-            <p>Platforms used or encountered across infrastructure, service management, collaboration, and reporting.</p>
-            <p class="skill-label">Core operational focus</p>
-            <ul class="skill-list">
-              <li>Microsoft 365</li>
-              <li>Azure</li>
-              <li>Active Directory</li>
-              <li>Microsoft Entra ID</li>
-              <li>SCCM / MECM</li>
-              <li>Tanium</li>
-              <li>Power Automate</li>
-              <li>SharePoint</li>
-            </ul>
-            <p class="skill-label">Additional platform exposure</p>
-            <ul class="skill-list">
-              <li>BMC Helix</li>
-              <li>ServiceNow</li>
-              <li>Jira</li>
-              <li>Google Workspace</li>
-              <li>Okta</li>
-              <li>Slack</li>
-              <li>Power BI</li>
-            </ul>
-          </article>
+            <article class="card reveal">
+              <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-service"></use></svg></span>
+              <h3>Endpoint Management</h3>
+              <p>Supporting endpoint administration, troubleshooting, and software deployment.</p>
+              <ul class="skill-list">
+                <li>Endpoint Management</li>
+                <li>SCCM / MECM</li>
+                <li>Tanium</li>
+                <li>Software Deployment</li>
+              </ul>
+              <details class="expandable">
+                <summary>Related operations</summary>
+                <p>Windows troubleshooting, incident coordination, endpoint deployment, and service restoration.</p>
+              </details>
+            </article>
 
-          <article class="card expertise-card reveal">
-            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-workflow"></use></svg></span>
-            <h3>Automation &amp; Productivity</h3>
-            <p>Exploring practical ways to standardize work, improve knowledge access, and support productivity.</p>
-            <ul class="skill-list">
-              <li>Power Automate</li>
-              <li>Microsoft 365 Copilot</li>
-              <li>Workflow Optimization</li>
-              <li>Process Standardization</li>
-              <li>Knowledge Base Development</li>
-              <li>Operational Reporting</li>
-              <li>AI-Assisted Productivity</li>
-            </ul>
-            <p class="skill-label">Developing skills</p>
-            <ul class="skill-list">
-              <li>Python Programming</li>
-              <li>Django Full-Stack Development</li>
-            </ul>
-          </article>
+            <article class="card reveal">
+              <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-alert"></use></svg></span>
+              <h3>ITSM &amp; ITOM</h3>
+              <p>Using structured service practices to support effective IT service delivery.</p>
+              <ul class="skill-list">
+                <li>ITSM</li>
+                <li>ITOM</li>
+                <li>Incident Management</li>
+                <li>Problem Management</li>
+                <li>Change Management</li>
+                <li>Request Management</li>
+                <li>SLA / KPI Monitoring</li>
+                <li>Root Cause Analysis</li>
+                <li>Knowledge Management</li>
+              </ul>
+            </article>
+
+            <article class="card reveal">
+              <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-workflow"></use></svg></span>
+              <h3>Automation &amp; Power Automate</h3>
+              <p>Exploring practical ways to standardize work and support productivity.</p>
+              <ul class="skill-list">
+                <li>Power Automate</li>
+                <li>Workflow Optimization</li>
+                <li>Process Standardization</li>
+                <li>Microsoft 365 Copilot</li>
+              </ul>
+              <details class="expandable">
+                <summary>Developing skills</summary>
+                <p>Python programming and Django full-stack development are current learning interests, not established professional specializations.</p>
+              </details>
+            </article>
+
+            <article class="card reveal">
+              <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-people"></use></svg></span>
+              <h3>Technical Leadership</h3>
+              <p>Supporting engineers and coordinating complex technical work with a service-focused approach.</p>
+              <ul class="skill-list">
+                <li>Technical Escalation</li>
+                <li>Team Mentoring</li>
+                <li>Training</li>
+                <li>Cross-functional Collaboration</li>
+              </ul>
+              <details class="expandable">
+                <summary>Leadership responsibilities</summary>
+                <p>Day-to-day technical guidance, process training, onboarding support, documentation, and knowledge sharing.</p>
+              </details>
+            </article>
+
+            <article class="card reveal">
+              <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-grid"></use></svg></span>
+              <h3>Platforms &amp; Tools</h3>
+              <p>Tools used or encountered across service management, collaboration, and reporting.</p>
+              <p class="skill-label">Additional platform exposure</p>
+              <ul class="skill-list">
+                <li>BMC Helix</li>
+                <li>ServiceNow</li>
+                <li>Jira</li>
+                <li>Google Workspace</li>
+                <li>Okta</li>
+                <li>Slack</li>
+                <li>Power BI</li>
+              </ul>
+            </article>
+          </div>
+
+          <figure class="expertise-image reveal">
+            <img
+              src="4.jpg"
+              alt="Electric-blue neural circuitry and connected digital networks"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="image-caption">Infrastructure expertise across connected systems.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -1684,8 +1893,7 @@
           <p class="section-kicker">Leadership &amp; management</p>
           <h2 id="leadership-title">Leading Through Technical Ownership and People Development</h2>
           <p class="section-intro">
-            A hands-on approach to supporting engineers, coordinating services,
-            and improving operational practices.
+            Hands-on responsibilities supporting engineers, services, and operational practices.
           </p>
         </div>
 
@@ -1694,36 +1902,60 @@
             <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-people"></use></svg></span>
             <h3>Team Leadership &amp; Mentoring</h3>
             <p>Support engineers through coaching, knowledge sharing, technical guidance, and development that encourages accountability and independent problem-solving.</p>
+            <details class="expandable">
+              <summary>Responsibility details</summary>
+              <p>Mentored junior engineers and analysts, provided floor leadership, and supported day-to-day technical supervision in prior roles.</p>
+            </details>
           </article>
 
           <article class="card leadership-card reveal">
             <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-compass"></use></svg></span>
-            <h3>IT Service Delivery</h3>
+            <h3>Service Ownership</h3>
             <p>Coordinate escalations, incident resolution, and operational priorities with attention to reliability, SLA adherence, business impact, and user experience.</p>
+            <details class="expandable">
+              <summary>Responsibility details</summary>
+              <p>Experience includes service delivery activities, high-impact incident escalation, and operational follow-through.</p>
+            </details>
+          </article>
+
+          <article class="card leadership-card reveal">
+            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-alert"></use></svg></span>
+            <h3>Technical Escalation Management</h3>
+            <p>Provide technical guidance during complex incidents, coordinate troubleshooting, support service restoration, and contribute to root-cause analysis.</p>
+            <details class="expandable">
+              <summary>Responsibility details</summary>
+              <p>Served as an escalation point for complex technical issues and high-impact incidents in infrastructure support operations.</p>
+            </details>
           </article>
 
           <article class="card leadership-card reveal">
             <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-message"></use></svg></span>
-            <h3>Cross-functional Collaboration</h3>
-            <p>Work with infrastructure, cloud, security, Microsoft 365, and business teams to resolve complex issues and support technology initiatives.</p>
+            <h3>Stakeholder Collaboration</h3>
+            <p>Work with infrastructure, cloud, security, Microsoft 365, business stakeholders, and service delivery groups to resolve issues and support technology priorities.</p>
+            <details class="expandable">
+              <summary>Responsibility details</summary>
+              <p>Collaborated with global technology teams, account managers, customers, vendors, and project teams in different roles.</p>
+            </details>
           </article>
 
           <article class="card leadership-card reveal">
             <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-chart"></use></svg></span>
             <h3>Operational Excellence</h3>
             <p>Identify opportunities to improve support processes, strengthen knowledge management, standardize workflows, and support continuous service improvement.</p>
-          </article>
-
-          <article class="card leadership-card reveal">
-            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-alert"></use></svg></span>
-            <h3>Technical Escalation &amp; Incident Management</h3>
-            <p>Provide technical guidance during complex incidents, coordinate troubleshooting, support service restoration, and contribute to root-cause analysis.</p>
+            <details class="expandable">
+              <summary>Responsibility details</summary>
+              <p>Contributed to documentation, knowledge sharing, operational reporting, and support process improvement.</p>
+            </details>
           </article>
 
           <article class="card leadership-card reveal">
             <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-book"></use></svg></span>
             <h3>Training &amp; Capability Development</h3>
             <p>Build engineering capability through process training, onboarding, quality feedback, documentation, and practical knowledge transfer.</p>
+            <details class="expandable">
+              <summary>Responsibility details</summary>
+              <p>Served as a technical process trainer and supported onboarding, structured training, and practical knowledge transfer.</p>
+            </details>
           </article>
         </div>
       </div>
@@ -1799,7 +2031,7 @@
             </div>
             <p class="timeline-meta"><strong>Sutherland</strong> · Mumbai, Maharashtra, India</p>
             <ul class="detail-list">
-              <li>Delivered technical and infrastructure support for global client environments.</li>
+              <li>Delivered technical and infrastructure support for global client environments, including McAfee and Uber.</li>
               <li>Supported endpoint, application, access, and service-related troubleshooting.</li>
               <li>Served in floor support and technical supervisory responsibilities.</li>
               <li>Guided engineers through complex troubleshooting and escalation handling.</li>
@@ -1828,7 +2060,7 @@
     <section id="projects" aria-labelledby="projects-title">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="section-kicker">Projects &amp; contributions</p>
+          <p class="section-kicker">Projects &amp; engineering decisions</p>
           <h2 id="projects-title">Selected Initiatives &amp; Operational Contributions</h2>
           <p class="section-intro">
             Practical examples of endpoint operations, service delivery,
@@ -1839,10 +2071,10 @@
         <div class="case-grid">
           <article class="case-card reveal">
             <div class="case-top">
-              <span class="case-number">01 / OPERATIONS</span>
+              <span class="case-number">01 / SERVICE CONTINUITY</span>
               <span class="status">Endpoint operations</span>
             </div>
-            <h3>Enterprise Endpoint Deployment &amp; Service Restoration</h3>
+            <h3>Windows 11 Deployment &amp; Service Continuity</h3>
             <dl class="case-details">
               <div>
                 <dt>Challenge</dt>
@@ -1850,15 +2082,15 @@
               </div>
               <div>
                 <dt>Approach</dt>
-                <dd>Use risk-aware deployment coordination and troubleshooting to support service restoration.</dd>
+                <dd>The rollout was paused while options to support service continuity were applied.</dd>
               </div>
               <div>
                 <dt>Actions</dt>
-                <dd>The rollout was paused, rollback and an interim Windows 11 23H2 deployment were used.</dd>
+                <dd>Rollback and an interim Windows 11 23H2 deployment were used. Updates were later resumed through Tanium.</dd>
               </div>
               <div>
                 <dt>Outcome</dt>
-                <dd>Updates were later resumed through Tanium.</dd>
+                <dd>A risk-aware deployment response and service restoration approach; no deployment volumes or quantified results are claimed.</dd>
               </div>
             </dl>
             <div class="case-technologies">
@@ -1867,37 +2099,38 @@
                 <li>Windows endpoints</li>
                 <li>SCCM / MECM</li>
                 <li>Tanium</li>
-                <li>Change and incident coordination</li>
+                <li>Change coordination</li>
+                <li>Incident coordination</li>
               </ul>
             </div>
           </article>
 
           <article class="case-card reveal">
             <div class="case-top">
-              <span class="case-number">02 / DELIVERY</span>
-              <span class="status">Service delivery</span>
+              <span class="case-number">02 / SERVICE DELIVERY</span>
+              <span class="status">Operational contribution</span>
             </div>
             <h3>IT Service Delivery &amp; Operational Improvement</h3>
             <dl class="case-details">
               <div>
-                <dt>Challenge</dt>
-                <dd>Complex escalations and incidents require coordinated troubleshooting and clear operational practices.</dd>
+                <dt>Focus</dt>
+                <dd>Technical escalations, incident coordination, knowledge management, service quality, and support process improvement.</dd>
               </div>
               <div>
                 <dt>Approach</dt>
-                <dd>Support service delivery through structured troubleshooting, knowledge sharing, and process standardization.</dd>
-              </div>
-              <div>
-                <dt>Actions</dt>
-                <dd>Contributed to technical escalation management, incident coordination, operational reporting, and support process improvement.</dd>
+                <dd>Support delivery through structured troubleshooting, knowledge sharing, and practical process standardization.</dd>
               </div>
               <div>
                 <dt>Contribution</dt>
-                <dd>Operational involvement in service quality and knowledge management; no quantified outcome is claimed.</dd>
+                <dd>Contributed to technical escalation management, incident coordination, operational reporting, and support process improvement.</dd>
+              </div>
+              <div>
+                <dt>Outcome</dt>
+                <dd>Operational involvement is described without claiming a named formal project or measurable improvement.</dd>
               </div>
             </dl>
             <div class="case-technologies">
-              <h4>Focus</h4>
+              <h4>Focus areas</h4>
               <ul class="skill-list">
                 <li>Escalations</li>
                 <li>Incident coordination</li>
@@ -1912,10 +2145,10 @@
               <span class="case-number">03 / AUTOMATION</span>
               <span class="status">In development</span>
             </div>
-            <h3>Workflow Automation &amp; Productivity</h3>
+            <h3>Microsoft 365 Workflow Automation</h3>
             <dl class="case-details">
               <div>
-                <dt>Challenge</dt>
+                <dt>Focus</dt>
                 <dd>Explore how a recurring team request process can be supported by a standardized workflow.</dd>
               </div>
               <div>
@@ -1923,8 +2156,8 @@
                 <dd>Explore and build workflow automation using Microsoft 365 tools.</dd>
               </div>
               <div>
-                <dt>Actions</dt>
-                <dd>Developing a weekly team dinner request process using Microsoft Forms, Power Automate, and SharePoint.</dd>
+                <dt>Initiative</dt>
+                <dd>A weekly team dinner request process using Microsoft Forms, Power Automate, and SharePoint.</dd>
               </div>
               <div>
                 <dt>Status</dt>
@@ -1932,49 +2165,48 @@
               </div>
             </dl>
             <div class="case-technologies">
-              <h4>Technologies &amp; focus</h4>
+              <h4>Technologies</h4>
               <ul class="skill-list">
                 <li>Microsoft Forms</li>
                 <li>Power Automate</li>
                 <li>SharePoint</li>
                 <li>Microsoft 365</li>
-                <li>Workflow standardization</li>
               </ul>
             </div>
           </article>
 
           <article class="case-card reveal">
             <div class="case-top">
-              <span class="case-number">04 / PEOPLE</span>
+              <span class="case-number">04 / KNOWLEDGE</span>
               <span class="status">People &amp; knowledge</span>
             </div>
             <h3>Technical Training &amp; Knowledge Management</h3>
             <dl class="case-details">
               <div>
-                <dt>Challenge</dt>
-                <dd>Support engineers with accessible technical knowledge and consistent processes.</dd>
+                <dt>Focus</dt>
+                <dd>Support engineers with practical training, onboarding, technical coaching, and accessible knowledge.</dd>
               </div>
               <div>
                 <dt>Approach</dt>
-                <dd>Combine practical coaching and knowledge transfer with structured documentation.</dd>
-              </div>
-              <div>
-                <dt>Actions</dt>
-                <dd>Supported onboarding, process training, knowledge base development, and standard operating procedure documentation.</dd>
+                <dd>Combine knowledge transfer with structured training and documentation.</dd>
               </div>
               <div>
                 <dt>Contribution</dt>
-                <dd>Training and knowledge-sharing work through support and supervisory responsibilities.</dd>
+                <dd>Supported process training, onboarding, knowledge base development, and standard operating procedure documentation.</dd>
+              </div>
+              <div>
+                <dt>Context</dt>
+                <dd>These contributions are based on support and supervisory responsibilities.</dd>
               </div>
             </dl>
             <div class="case-technologies">
-              <h4>Focus</h4>
+              <h4>Focus areas</h4>
               <ul class="skill-list">
                 <li>Training</li>
                 <li>Onboarding</li>
                 <li>Documentation</li>
                 <li>Technical coaching</li>
-                <li>Support quality</li>
+                <li>Knowledge transfer</li>
               </ul>
             </div>
           </article>
@@ -1982,7 +2214,53 @@
       </div>
     </section>
 
-    <section class="alternate" id="education" aria-labelledby="education-title">
+    <section class="alternate" id="ai-automation" aria-labelledby="ai-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Technology exploration</p>
+          <h2 id="ai-title">Exploring Intelligent Technology &amp; Automation</h2>
+          <p class="section-intro">
+            A practical interest in applying emerging tools thoughtfully to
+            workplace productivity and operational workflows.
+          </p>
+        </div>
+
+        <div class="ai-showcase reveal">
+          <div class="ai-image">
+            <img
+              src="2.jpg"
+              alt="Electric neural connections and a futuristic AI-inspired figure"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+          <div class="ai-copy">
+            <p class="section-kicker">Professional development</p>
+            <h3>Practical exploration, grounded in real operations.</h3>
+            <p>
+              I am exploring how AI-enabled productivity and workflow automation
+              can support everyday technology work. This is an area of professional
+              development and practical exploration, not a claim of building
+              production AI systems.
+            </p>
+            <ul class="skill-list">
+              <li>Power Automate</li>
+              <li>Microsoft 365 Copilot</li>
+              <li>Workflow Automation</li>
+              <li>AI Fundamentals</li>
+              <li>Python Learning</li>
+              <li>Process Optimization</li>
+            </ul>
+            <p style="margin-top: 17px;">
+              The weekly team dinner request workflow using Microsoft Forms,
+              Power Automate, and SharePoint is in development.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
       <div class="container">
         <div class="section-heading reveal">
           <p class="section-kicker">Education</p>
@@ -1992,7 +2270,7 @@
         <article class="education-card reveal">
           <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-book"></use></svg></span>
           <div>
-            <h3>Bachelor of Business Administration (BBA)</h3>
+            <h3>Bachelor of Business Administration</h3>
             <p><strong>Dr. C. V. Raman University</strong></p>
             <p>Business Administration and Management</p>
             <p>March 2013 - September 2016</p>
@@ -2001,115 +2279,155 @@
       </div>
     </section>
 
-    <section id="learning" aria-labelledby="learning-title">
+    <section class="alternate" id="learning" aria-labelledby="learning-title">
       <div class="container">
         <div class="section-heading reveal">
           <p class="section-kicker">Certifications &amp; continuous learning</p>
           <h2 id="learning-title">Building knowledge over time.</h2>
           <p class="section-intro">
-            Completed credentials are listed separately from ongoing study and
+            Completed credentials are distinguished from ongoing learning and
             areas of exploration.
           </p>
         </div>
 
-        <div class="learning-group">
-          <h3>Completed credentials</h3>
-          <div class="credential-grid">
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-award"></use></svg>
-                <span class="status">Completed</span>
-              </div>
-              <h4>EF SET English Certificate</h4>
-              <p>Score: 73/100 · C2 Proficient</p>
-            </article>
+        <div class="learning-showcase">
+          <figure class="learning-image reveal">
+            <img
+              src="3.jpg"
+              alt="Digital brain surrounded by electronic circuitry"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="image-caption">Continuous learning across technology and operations.</figcaption>
+          </figure>
 
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-award"></use></svg>
-                <span class="status">Completed</span>
+          <div class="learning-content">
+            <div class="learning-group">
+              <h3>Completed credentials</h3>
+              <div class="credential-grid">
+                <article class="credential reveal">
+                  <div class="credential-top">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-award"></use></svg>
+                    <span class="status">Completed</span>
+                  </div>
+                  <h4>EF SET English Certificate</h4>
+                  <p>73/100 · C2 Proficient</p>
+                </article>
+                <article class="credential reveal">
+                  <div class="credential-top">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-award"></use></svg>
+                    <span class="status">Completed</span>
+                  </div>
+                  <h4>Technical Support Fundamentals</h4>
+                </article>
+                <article class="credential reveal">
+                  <div class="credential-top">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-award"></use></svg>
+                    <span class="status">Completed</span>
+                  </div>
+                  <h4>Google Certifications</h4>
+                </article>
               </div>
-              <h4>Technical Support Fundamentals</h4>
-            </article>
+            </div>
 
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-award"></use></svg>
-                <span class="status">Completed</span>
+            <div class="learning-group">
+              <h3>Ongoing learning &amp; professional development</h3>
+              <div class="credential-grid">
+                <article class="credential reveal">
+                  <div class="credential-top"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg><span class="status">Learning</span></div>
+                  <h4>AI for Business Leaders</h4>
+                </article>
+                <article class="credential reveal">
+                  <div class="credential-top"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg><span class="status">Learning</span></div>
+                  <h4>8D Problem Solving</h4>
+                </article>
+                <article class="credential reveal">
+                  <div class="credential-top"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg><span class="status">Learning</span></div>
+                  <h4>Python Programming</h4>
+                </article>
+                <article class="credential reveal">
+                  <div class="credential-top"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg><span class="status">Learning</span></div>
+                  <h4>Django Full-Stack Development</h4>
+                </article>
+                <article class="credential reveal">
+                  <div class="credential-top"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg><span class="status">Learning</span></div>
+                  <h4>ITIL Fundamentals</h4>
+                </article>
+                <article class="credential reveal">
+                  <div class="credential-top"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg><span class="status">Learning</span></div>
+                  <h4>Azure Fundamentals</h4>
+                </article>
+                <article class="credential reveal">
+                  <div class="credential-top"><svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg><span class="status">Learning</span></div>
+                  <h4>AI Fundamentals</h4>
+                </article>
+                <article class="credential reveal">
+                  <div class="credential-top"><svg class="icon" aria-hidden="true"><use href="#icon-workflow"></use></svg><span class="status">Exploring</span></div>
+                  <h4>Infrastructure Automation</h4>
+                </article>
               </div>
-              <h4>Google Certifications</h4>
-            </article>
+            </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="learning-group">
-          <h3>Ongoing professional development</h3>
-          <div class="credential-grid">
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>
-                <span class="status">Currently Learning</span>
-              </div>
-              <h4>AI for Business Leaders</h4>
-            </article>
+    <section id="why-arun" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Recruiter perspective</p>
+          <h2 id="why-title">Technical Depth. Operational Ownership. People Leadership.</h2>
+          <p class="section-intro">
+            A grounded view of the experience I bring to infrastructure and
+            technology operations teams.
+          </p>
+        </div>
 
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>
-                <span class="status">Currently Learning</span>
-              </div>
-              <h4>Certified 8D Problem Solving Expert learning</h4>
-              <p>Professional development; not presented as a completed certification.</p>
-            </article>
+        <div class="leadership-grid">
+          <article class="card reveal">
+            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-alert"></use></svg></span>
+            <h3>Technical Problem-Solving</h3>
+            <p>Structured troubleshooting and escalation experience across enterprise infrastructure and end-user support.</p>
+            <p class="skill-label">Relevant example</p>
+            <p>Responded to network connectivity issues identified during a Windows 11 rollout, including pausing the rollout and using an interim deployment approach.</p>
+            <a class="footer-link" href="#projects">View deployment case study →</a>
+          </article>
 
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>
-                <span class="status">Currently Learning</span>
-              </div>
-              <h4>Python Programming</h4>
-            </article>
+          <article class="card reveal">
+            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-service"></use></svg></span>
+            <h3>IT Operations Leadership</h3>
+            <p>Service delivery and operational coordination in enterprise support environments.</p>
+            <p class="skill-label">Relevant experience</p>
+            <p>Incident coordination, high-impact escalations, service quality, and operational priorities.</p>
+            <a class="footer-link" href="#experience">Explore experience →</a>
+          </article>
 
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>
-                <span class="status">Currently Learning</span>
-              </div>
-              <h4>Django Full-Stack Development</h4>
-            </article>
+          <article class="card reveal">
+            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-people"></use></svg></span>
+            <h3>Team Leadership</h3>
+            <p>Technical guidance and people development as part of hands-on support and supervisory responsibilities.</p>
+            <p class="skill-label">Relevant experience</p>
+            <p>Mentoring junior engineers, floor leadership, technical process training, and knowledge transfer.</p>
+            <a class="footer-link" href="#leadership">Explore leadership →</a>
+          </article>
 
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>
-                <span class="status">Currently Learning</span>
-              </div>
-              <h4>ITIL Fundamentals</h4>
-            </article>
+          <article class="card reveal">
+            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-message"></use></svg></span>
+            <h3>Business &amp; Technology Collaboration</h3>
+            <p>Coordination across technical teams, service delivery groups, stakeholders, customers, vendors, and project teams.</p>
+            <p class="skill-label">Relevant experience</p>
+            <p>Collaborated on infrastructure support and enterprise technology project delivery activities.</p>
+            <a class="footer-link" href="#experience">Review career history →</a>
+          </article>
 
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>
-                <span class="status">Currently Learning</span>
-              </div>
-              <h4>Microsoft Azure Fundamentals</h4>
-            </article>
-
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-book"></use></svg>
-                <span class="status">Currently Learning</span>
-              </div>
-              <h4>Microsoft AI Fundamentals</h4>
-            </article>
-
-            <article class="credential reveal">
-              <div class="credential-top">
-                <svg class="icon" aria-hidden="true"><use href="#icon-workflow"></use></svg>
-                <span class="status">Exploring</span>
-              </div>
-              <h4>Infrastructure Automation</h4>
-            </article>
-          </div>
+          <article class="card reveal">
+            <span class="icon-box" aria-hidden="true"><svg class="icon"><use href="#icon-workflow"></use></svg></span>
+            <h3>Automation &amp; Continuous Improvement</h3>
+            <p>Practical interest in workflow optimization and consistent operational practices.</p>
+            <p class="skill-label">Relevant example</p>
+            <p>Exploring a team request workflow with Microsoft Forms, Power Automate, and SharePoint; work remains in development.</p>
+            <a class="footer-link" href="#ai-automation">Explore automation →</a>
+          </article>
         </div>
       </div>
     </section>
@@ -2117,51 +2435,55 @@
     <section class="alternate" id="fit" aria-labelledby="fit-title">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="section-kicker">Explore my fit</p>
-          <h2 id="fit-title">Connecting experience to future opportunities.</h2>
+          <p class="section-kicker">Explore my experience by role</p>
+          <h2 id="fit-title">Relevant experience, considered by career direction.</h2>
           <p class="section-intro">
-            Explore how my current technical and people leadership experience
-            relates to the roles I am interested in pursuing.
+            Select a role to see related experience and strengths. These are
+            future career interests, not positions already held.
           </p>
         </div>
 
         <div class="panel fit-panel reveal">
           <div>
-            <h3>Choose an area</h3>
-            <p>These are career directions, not claims of positions already held.</p>
-            <div class="fit-buttons" aria-label="Career interests">
-              <button class="choice-button" type="button" data-fit="infrastructure" aria-pressed="true">Infrastructure Management</button>
-              <button class="choice-button" type="button" data-fit="operations" aria-pressed="false">IT Operations Management</button>
-              <button class="choice-button" type="button" data-fit="delivery" aria-pressed="false">Service Delivery Management</button>
-              <button class="choice-button" type="button" data-fit="lead" aria-pressed="false">Infrastructure Lead</button>
-              <button class="choice-button" type="button" data-fit="technical" aria-pressed="false">Senior Technical Leadership</button>
+            <h3>Choose a role</h3>
+            <p>Review related skills, experience, and examples.</p>
+            <div class="choice-list" aria-label="Career interests">
+              <button class="choice-button" type="button" data-role="infrastructure-lead" aria-pressed="true">Infrastructure Lead</button>
+              <button class="choice-button" type="button" data-role="operations-manager" aria-pressed="false">IT Operations Manager</button>
+              <button class="choice-button" type="button" data-role="service-manager" aria-pressed="false">IT Service Delivery Manager</button>
+              <button class="choice-button" type="button" data-role="senior-engineer" aria-pressed="false">Senior Infrastructure Engineer</button>
             </div>
           </div>
 
-          <div class="fit-output" aria-live="polite" aria-atomic="true">
-            <h3 id="fit-output-title">Infrastructure Management</h3>
-            <p id="fit-output-description">
-              Enterprise infrastructure operations, endpoint and identity support,
-              technical escalations, and mentoring provide a foundation for a
-              future infrastructure management role.
+          <div class="choice-output fit-output" aria-live="polite" aria-atomic="true">
+            <h3 id="role-title">Infrastructure Lead</h3>
+            <p id="role-summary">
+              Hands-on infrastructure operations, technical escalation, deployment
+              coordination, and engineer mentoring are relevant experience for this
+              future direction.
             </p>
+            <ul class="detail-list" id="role-details">
+              <li>Infrastructure and endpoint operations</li>
+              <li>Technical guidance and team mentoring</li>
+              <li>Windows deployment and service continuity case study</li>
+            </ul>
           </div>
         </div>
 
         <noscript>
           <p class="section-intro">
-            Career interests also include IT operations management, service delivery
-            management, infrastructure lead, and senior technical leadership.
+            Career interests also include IT Operations Manager, IT Service Delivery
+            Manager, and Senior Infrastructure Engineer.
           </p>
         </noscript>
       </div>
     </section>
 
-    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+    <section class="alternate" id="contact" aria-labelledby="contact-title">
       <div class="container contact-grid">
         <div>
           <p class="section-kicker">Contact</p>
-          <h2 id="contact-title">Let’s connect about infrastructure and service leadership.</h2>
+          <h2 id="contact-title">Let’s Build Better Technology Operations.</h2>
           <p class="contact-copy">
             I welcome professional conversations about IT operations, service
             delivery, infrastructure leadership, and opportunities to support
@@ -2176,8 +2498,8 @@
         </div>
 
         <div class="panel">
-          <h3>Connect with me</h3>
-          <p class="panel-note">Choose the channel that works best for you.</p>
+          <h3>Recruiter &amp; professional connections</h3>
+          <p class="panel-note">Reach me through email or my professional profiles.</p>
           <div class="contact-actions">
             <a class="button button-primary" href="mailto:arunkarnan93@gmail.com">
               Email Arun
@@ -2189,7 +2511,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              LinkedIn
+              Connect on LinkedIn
               <svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg>
             </a>
             <a
@@ -2198,7 +2520,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              GitHub
+              View GitHub
               <svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg>
             </a>
           </div>
@@ -2318,31 +2640,8 @@
         }
       };
 
-      const fitContent = {
-        infrastructure: {
-          title: "Infrastructure Management",
-          description: "Enterprise infrastructure operations, endpoint and identity support, technical escalations, and mentoring provide a foundation for a future infrastructure management role."
-        },
-        operations: {
-          title: "IT Operations Management",
-          description: "Experience in global support operations, incident coordination, operational priorities, and process improvement aligns with this career direction."
-        },
-        delivery: {
-          title: "IT Service Delivery Management",
-          description: "Service delivery, escalation coordination, SLA awareness, and stakeholder collaboration are relevant strengths for this future direction."
-        },
-        lead: {
-          title: "Infrastructure Lead",
-          description: "Hands-on infrastructure support, technical ownership, troubleshooting guidance, and team mentoring inform this area of interest."
-        },
-        technical: {
-          title: "Senior Technical Leadership",
-          description: "Technical judgment, cross-functional collaboration, knowledge sharing, and engineer development support this longer-term direction."
-        }
-      };
-
-      function setupChoices(selector, content, titleId, descriptionId, dataKey) {
-        const buttons = Array.from(document.querySelectorAll(selector));
+      function wireSimpleChoices(buttonSelector, dataKey, content, titleId, descriptionId) {
+        const buttons = Array.from(document.querySelectorAll(buttonSelector));
         const title = document.getElementById(titleId);
         const description = document.getElementById(descriptionId);
 
@@ -2361,8 +2660,72 @@
         });
       }
 
-      setupChoices("[data-focus]", focusContent, "focus-title", "focus-description", "focus");
-      setupChoices("[data-fit]", fitContent, "fit-output-title", "fit-output-description", "fit");
+      wireSimpleChoices("[data-focus]", "focus", focusContent, "focus-title", "focus-description");
+
+      const roleContent = {
+        "infrastructure-lead": {
+          title: "Infrastructure Lead",
+          summary: "Hands-on infrastructure operations, technical escalation, deployment coordination, and engineer mentoring are relevant experience for this future direction.",
+          details: [
+            "Infrastructure and endpoint operations",
+            "Technical guidance and team mentoring",
+            "Windows deployment and service continuity case study"
+          ]
+        },
+        "operations-manager": {
+          title: "IT Operations Manager",
+          summary: "Experience in global support operations, incident coordination, escalations, operational priorities, and process improvement relates to this future direction.",
+          details: [
+            "Global 24x7 L2/L3 support experience",
+            "Incident, problem, change, and knowledge processes",
+            "Operational reporting and continuous improvement contributions"
+          ]
+        },
+        "service-manager": {
+          title: "IT Service Delivery Manager",
+          summary: "Service delivery, escalation coordination, user impact awareness, technical training, and cross-functional collaboration are relevant strengths.",
+          details: [
+            "Enterprise IT service delivery activities",
+            "SLA awareness, high-impact incident escalation, and coordination",
+            "Knowledge sharing and support process standardization"
+          ]
+        },
+        "senior-engineer": {
+          title: "Senior Infrastructure Engineer",
+          summary: "Enterprise infrastructure support, Microsoft technologies, endpoint operations, and complex troubleshooting form relevant technical experience.",
+          details: [
+            "Microsoft 365, Azure, Active Directory, and Entra ID support",
+            "Endpoint management with SCCM / MECM and Tanium",
+            "Technical escalation and Windows deployment coordination"
+          ]
+        }
+      };
+
+      const roleButtons = Array.from(document.querySelectorAll("[data-role]"));
+      const roleTitle = document.getElementById("role-title");
+      const roleSummary = document.getElementById("role-summary");
+      const roleDetails = document.getElementById("role-details");
+
+      roleButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const role = roleContent[button.dataset.role];
+          if (!role) return;
+
+          roleButtons.forEach((choice) => {
+            choice.setAttribute("aria-pressed", String(choice === button));
+          });
+
+          roleTitle.textContent = role.title;
+          roleSummary.textContent = role.summary;
+          roleDetails.replaceChildren(
+            ...role.details.map((item) => {
+              const listItem = document.createElement("li");
+              listItem.textContent = item;
+              return listItem;
+            })
+          );
+        });
+      });
 
       if ("IntersectionObserver" in window && !reducedMotion.matches) {
         const revealObserver = new IntersectionObserver((entries, observer) => {
@@ -2381,7 +2744,9 @@
 
       function updateScrollState() {
         const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-        const progress = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+        const progress = scrollable > 0
+          ? Math.min(1, Math.max(0, window.scrollY / scrollable))
+          : 0;
         progressBar.style.transform = "scaleX(" + progress + ")";
 
         const headerHeight = document.querySelector(".site-header").getBoundingClientRect().height;
@@ -2422,9 +2787,9 @@
       let nodes = [];
       let width = 0;
       let height = 0;
-      let animationFrame = 0;
+      let frame = 0;
       let heroVisible = true;
-      let lastTime = 0;
+      let previousTime = 0;
       const pointer = { x: 0, y: 0, active: false };
 
       function resizeCanvas() {
@@ -2433,32 +2798,69 @@
         const bounds = hero.getBoundingClientRect();
         width = bounds.width;
         height = bounds.height;
-        const ratio = Math.min(window.devicePixelRatio || 1, 2);
+        const ratio = Math.min(window.devicePixelRatio || 1, 1.5);
 
         canvas.width = Math.round(width * ratio);
         canvas.height = Math.round(height * ratio);
         context.setTransform(ratio, 0, 0, ratio, 0, 0);
 
-        const count = mobileLayout.matches ? 18 : 34;
+        const count = mobileLayout.matches ? 16 : 32;
         nodes = Array.from({ length: count }, () => ({
           x: Math.random() * width,
           y: Math.random() * height,
-          vx: (Math.random() - .5) * 12,
-          vy: (Math.random() - .5) * 12,
-          radius: 1 + Math.random() * 1.2
+          vx: (Math.random() - .5) * 10,
+          vy: (Math.random() - .5) * 10,
+          radius: .8 + Math.random() * 1.1
         }));
+
+        if (reducedMotion.matches) {
+          context.clearRect(0, 0, width, height);
+          return;
+        }
+
+        drawStaticNetwork();
       }
 
-      function drawNetwork(time) {
-        if (!context) return;
-
-        const delta = lastTime ? Math.min((time - lastTime) / 1000, .05) : 0;
-        lastTime = time;
+      function drawStaticNetwork() {
+        if (!context || reducedMotion.matches) return;
         context.clearRect(0, 0, width, height);
 
-        const light = root.dataset.theme === "light";
-        const lineColor = light ? "18, 110, 150" : "92, 195, 230";
-        const distance = mobileLayout.matches ? 115 : 145;
+        const lineColor = root.dataset.theme === "light" ? "18, 110, 150" : "92, 195, 230";
+        const connectionDistance = mobileLayout.matches ? 105 : 135;
+
+        nodes.forEach((node, index) => {
+          for (let i = index + 1; i < nodes.length; i += 1) {
+            const other = nodes[i];
+            const distance = Math.hypot(node.x - other.x, node.y - other.y);
+
+            if (distance < connectionDistance) {
+              context.strokeStyle = "rgba(" + lineColor + ", " + ((1 - distance / connectionDistance) * .13) + ")";
+              context.lineWidth = 1;
+              context.beginPath();
+              context.moveTo(node.x, node.y);
+              context.lineTo(other.x, other.y);
+              context.stroke();
+            }
+          }
+
+          context.beginPath();
+          context.fillStyle = root.dataset.theme === "light"
+            ? "rgba(0, 111, 131, .32)"
+            : "rgba(128, 226, 255, .4)";
+          context.arc(node.x, node.y, node.radius, 0, Math.PI * 2);
+          context.fill();
+        });
+      }
+
+      function animateNetwork(time) {
+        if (!context) return;
+
+        const delta = previousTime ? Math.min((time - previousTime) / 1000, .04) : 0;
+        previousTime = time;
+        context.clearRect(0, 0, width, height);
+
+        const lineColor = root.dataset.theme === "light" ? "18, 110, 150" : "92, 195, 230";
+        const connectionDistance = mobileLayout.matches ? 105 : 135;
 
         nodes.forEach((node, index) => {
           node.x += node.vx * delta;
@@ -2471,18 +2873,18 @@
           node.y = Math.max(0, Math.min(height, node.y));
 
           context.beginPath();
-          context.fillStyle = light ? "rgba(0, 111, 131, .38)" : "rgba(128, 226, 255, .48)";
+          context.fillStyle = root.dataset.theme === "light"
+            ? "rgba(0, 111, 131, .38)"
+            : "rgba(128, 226, 255, .48)";
           context.arc(node.x, node.y, node.radius, 0, Math.PI * 2);
           context.fill();
 
           for (let i = index + 1; i < nodes.length; i += 1) {
             const other = nodes[i];
-            const dx = node.x - other.x;
-            const dy = node.y - other.y;
-            const length = Math.hypot(dx, dy);
+            const distance = Math.hypot(node.x - other.x, node.y - other.y);
 
-            if (length < distance) {
-              const opacity = (1 - length / distance) * (light ? .12 : .16);
+            if (distance < connectionDistance) {
+              const opacity = (1 - distance / connectionDistance) * .15;
               context.strokeStyle = "rgba(" + lineColor + ", " + opacity + ")";
               context.lineWidth = 1;
               context.beginPath();
@@ -2493,12 +2895,9 @@
           }
 
           if (pointer.active) {
-            const dx = node.x - pointer.x;
-            const dy = node.y - pointer.y;
-            const length = Math.hypot(dx, dy);
-
-            if (length < 130) {
-              context.strokeStyle = "rgba(" + lineColor + ", " + ((1 - length / 130) * .22) + ")";
+            const distance = Math.hypot(node.x - pointer.x, node.y - pointer.y);
+            if (distance < 125) {
+              context.strokeStyle = "rgba(" + lineColor + ", " + ((1 - distance / 125) * .2) + ")";
               context.beginPath();
               context.moveTo(node.x, node.y);
               context.lineTo(pointer.x, pointer.y);
@@ -2507,27 +2906,29 @@
           }
         });
 
-        animationFrame = window.requestAnimationFrame(drawNetwork);
+        frame = window.requestAnimationFrame(animateNetwork);
       }
 
       function stopNetwork() {
-        if (animationFrame) {
-          window.cancelAnimationFrame(animationFrame);
-          animationFrame = 0;
+        if (frame) {
+          window.cancelAnimationFrame(frame);
+          frame = 0;
         }
-        lastTime = 0;
+        previousTime = 0;
       }
 
       function syncNetwork() {
-        const shouldRun = context && !document.hidden && heroVisible && !reducedMotion.matches;
+        const shouldAnimate =
+          context &&
+          !document.hidden &&
+          heroVisible &&
+          !reducedMotion.matches;
 
-        if (shouldRun && !animationFrame) {
-          animationFrame = window.requestAnimationFrame(drawNetwork);
-        } else if (!shouldRun) {
+        if (shouldAnimate && !frame) {
+          frame = window.requestAnimationFrame(animateNetwork);
+        } else if (!shouldAnimate) {
           stopNetwork();
-          if (context && reducedMotion.matches) {
-            context.clearRect(0, 0, width, height);
-          }
+          drawStaticNetwork();
         }
       }
 
@@ -2544,14 +2945,16 @@
       });
 
       document.addEventListener("visibilitychange", syncNetwork);
-      reducedMotion.addEventListener("change", syncNetwork);
+      reducedMotion.addEventListener("change", () => {
+        resizeCanvas();
+        syncNetwork();
+      });
 
       if ("IntersectionObserver" in window) {
         const heroObserver = new IntersectionObserver((entries) => {
           heroVisible = entries[0].isIntersecting;
           syncNetwork();
         });
-
         heroObserver.observe(hero);
       }
 
@@ -2559,6 +2962,7 @@
         if (!mobileLayout.matches) closeMenu();
         resizeCanvas();
         updateScrollState();
+        syncNetwork();
       });
 
       root.classList.add("js");
